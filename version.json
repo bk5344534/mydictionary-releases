@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.2",
+  "versionCode": 1,
+  "versionName": "1.0",
   "releaseNotes": "단어 카드 아래 상세보기 펼침 및 스캔 크롭 기능 반영",
   "apkUrl": "https://github.com/bk5344534/mydictionary-releases/releases/download/v1.0.2/MyDictionary.apk"
 }
