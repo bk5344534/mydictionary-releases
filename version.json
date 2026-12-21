@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.6",
-  "releaseNotes": "상세보기 데이터 파이어베이스에 저장",
-  "apkUrl": "https://github.com/bk5344534/mydictionary-releases/releases/download/v1.6/MyDictionary_1.6.apk"
+  "versionCode": 7,
+  "versionName": "1.7",
+  "releaseNotes": "검색단어 목록비우기 추가",
+  "apkUrl": "https://github.com/bk5344534/mydictionary-releases/releases/download/v1.7/MyDictionary_1.7.apk"
 }
