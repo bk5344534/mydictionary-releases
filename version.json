@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.8",
-  "releaseNotes": "야간모드 가독성 향상, 단어장 버그수정",
-  "apkUrl": "https://github.com/bk5344534/mydictionary-releases/releases/download/v1.8/MyDictionary_1.8.apk"
+  "versionCode": 9,
+  "versionName": "1.9",
+  "releaseNotes": "단어장 등록단어 삭제 버그 수정",
+  "apkUrl": "https://github.com/bk5344534/mydictionary-releases/releases/download/v1.9/MyDictionary_1.9.apk"
 }
